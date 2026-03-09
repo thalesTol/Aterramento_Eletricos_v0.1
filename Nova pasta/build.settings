@@ -1,0 +1,99 @@
+settings = {
+ 
+
+--[[
+orientation = 
+{
+	default = "portrait",
+	supported = { "portrait", "portraitUpsideDown","landscapeRight","landscapeLeft"}
+},]]
+
+--[[ 
+iphone = {
+	plist = 
+	{
+		--UIStatusBarHidden = false,
+		--UIPrerenderedIcon = true, -- set to false for "shine" overlay
+		CFBundleIconFile = "Icon.png",
+		 
+		CFBundleIconFiles = {       
+			"Icon.png",
+			"Icon@2x.png",
+			"Icon-40.png",
+			"Icon-40@2x.png",
+			"Icon-60.png",
+			"Icon-60@2x.png",
+			"Icon-72.png",
+			"Icon-72@2x.png",
+			"Icon-76.png",
+			"Icon-76@2x.png",
+			"Icon-Small-50.png",
+			"Icon-Small-50@2x.png",
+			"Icon-Small.png",
+			"Icon-Small@2x.png",
+			"Icon-Small-40.png",
+			"Icon-Small-40@2x.png"
+		},
+		UIStatusBarHidden = true,
+		UIPrerenderedIcon = true, -- set to false for "shine" overlay
+		UIAppFonts =
+		{
+			"HelveticaNeue-Light.ttf",
+		},
+		UIApplicationExitsOnSuspend = false, -- uncomment to quit app on suspend
+	 
+		CFBundleURLTypes = 
+		{
+			{
+				CFBundleURLSchemes =
+				{
+					--"fb1234567890", -- example scheme for facebook
+					"bargainhunter", -- bargain hunter url scheme
+				},
+			},
+		},
+	}
+},
+]]
+ 
+ 
+-- Android permissions
+
+ 
+android =
+   {
+	  usesPermissions =
+        {
+            "android.permission.INTERNET",
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            --"android.permission.ACCESS_FINE_LOCATION",
+            --"android.permission.ACCESS_COARSE_LOCATION",
+            --"android.permission.ACCESS_COARSE_LOCATION",
+        },
+		--[[plugins =
+			{
+				-- key is the name passed to Lua's 'require()'
+				["plugin.flurry.analytics"] =
+				{
+					-- required
+					publisherId = "com.coronalabs",
+				},
+			},]]
+      intentFilters =
+      {
+         {
+            label = "Bargain Hunter",
+            actions = { "android.intent.action.VIEW" },
+            categories =
+            {
+               "android.intent.category.DEFAULT",
+               "android.intent.category.BROWSABLE",
+            },
+            data = { scheme = "bargainhunter" },
+         },
+         -- You can add more intent filters here.
+      },
+   },
+ 
+ 
+}

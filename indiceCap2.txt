@@ -1,0 +1,17 @@
+
+titulo,Capítulo 2: COMPORTAMENTO DO SOLO QUANTO À RESISTIVIDADE ELÉTRICA,127
+subtitulo,2.1 - Espalhamento da Corrente Elétrica em solos homogêneos,127
+subtitulo,2.2 - Método "Wenner" para Medição da Resistividade Eletrica em Solos Homogêneos,127
+subtitulo,2.3 - Modelo Físico do Solo Quanto à sua Resistividade Elétrica - Solos Heterogêneos,127
+subtitulo,2.4 - Resistividade Aparente em Solos Estratificados Horizontalmente - Método "Wenner" para Medição da Resistividade Elétrica,127
+subtitulo,2.5 - Método da Estratificação do Solo em Camadas Horizontais,127
+subtitulo,2.6 - Processo de Aferição do Método de Estratificação do Solo em Camadas Horizontais - Utilização do Programa AFERE,127
+subtitulo,2.7 - Questões,127
+subtitulo2,.exercício 1,127
+subtitulo2,.exercício 2,127
+subtitulo2,.exercício 3,127
+subtitulo2,.exercício 4,127
+subtitulo2,.exercício 5,127
+subtitulo2,.exercício 6,127
+subtitulo2,.exercício 7,127
+subtitulo2,.exercício 8,127

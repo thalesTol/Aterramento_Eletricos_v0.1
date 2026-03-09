@@ -1,0 +1,9 @@
+
+titulo,Capítulo 4: ATERRAMENTOS ELÉTRICOS EM DESCARGAS ATMOSFÉRICAS,129
+subtitulo,4.1 - Resistência Dinâmica,129
+subtitulo,4.2 - Indutância,129
+subtitulo,4.3 - Questões,129
+subtitulo2,.exercício 1,129
+subtitulo2,.exercício 2,129
+subtitulo2,.exercício 3,129
+subtitulo2,.exercício 4,129

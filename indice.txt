@@ -1,0 +1,7 @@
+
+titulo,Nível 1 - Técnico,4
+subtitulo,.Conceitos Físicos,4
+titulo,Nível 2 - Básico,4
+subtitulo,.Nível 1 + Cálculos Fundamentais,4
+titulo,Nível 3 - Avançado,4
+subtitulo,.Nível 2 + Demonstrações Matmáticas,4
